@@ -1,0 +1,16 @@
+.vscode/
+.xmake/
+
+py_arducam/
+CMakeFiles/
+
+build/
+
+/Arducam_tof_camera/ros2_publisher/install/
+/Arducam_tof_camera/ros2_publisher/log/
+/Arducam_tof_camera/ros2_publisher/*.json
+/Arducam_tof_camera/example/python/*.json
+
+*.patch
+/*.json
+/cali.bin
